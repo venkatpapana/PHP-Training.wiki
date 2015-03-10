@@ -1,1 +1,2 @@
-Welcome to the PHP-Training wiki!
+## Topics
+[PHP Functions](https://github.com/venkatpapana/PHP-Training/wiki/Functions---Programs)
