@@ -55,3 +55,7 @@
 
          input: 1988-09-28
          output: 26years
+11) write a func to count the number of array elements.
+
+         input: array(10,20,30,100)
+         output: 4
